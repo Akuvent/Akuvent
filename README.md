@@ -67,7 +67,7 @@ I ship small Godot projects in public under **@akuvent** and put the public-faci
 
 [![Solace](https://img.shields.io/badge/Solace-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/ozzz35/ComfyJamGame)
 [![Kinetum: Please Slow Down](https://img.shields.io/badge/Kinetum:_Please_Slow_Down-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/Akuvent/kinetum-please-slow-down)
-[![platformer_training](https://img.shields.io/badge/platformer__training-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/Akuvent/platformer_training)
+[![Freakin' Hell](https://img.shields.io/badge/Freakin'_Hell-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/Akuvent/freakin-hell)
 [![termilike](https://img.shields.io/badge/termilike-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/Akuvent/termilike)
 
 </div>
@@ -76,7 +76,7 @@ I ship small Godot projects in public under **@akuvent** and put the public-faci
 |---|---|
 | [**Kinetum:_Please_Slow_Down**](https://github.com/Akuvent/kinetum-please-slow-down) | One bullet, parry, heat. Built around speed: read the shot, parry it, and turn the fight before it cools down. |
 | [**Solace**](https://github.com/ozzz35/ComfyJamGame) | A cozy game about blowing leaves away from gardens made for the comfy game jam 2026! |
-| [**platformer_training**](https://github.com/Akuvent/platformer_training) | Finished Mario-style archive. Player, enemies, coins, checkpoints, moving platforms, SFX. Scope closed on purpose. |
+| [**Freakin' Hell**](https://github.com/Akuvent/freakin-hell) | 2D arena fighter in Godot 4.7 with C#. Local two-player combat, shifting platforms, virus rot, stocks and match flow. Card builds and online play planned. |
 | [**termilike**](https://github.com/Akuvent/termilike) | ASCII turn-based roguelike in C99. Fixed grid, `@` player, instant WASD input. Ecole 42 piscine-style Makefile on MSYS2 UCRT64. |
 ---
 
@@ -88,12 +88,13 @@ I ship small Godot projects in public under **@akuvent** and put the public-faci
 ![Godot](https://img.shields.io/badge/Godot_4-0D1117?style=for-the-badge&logo=godotengine&logoColor=478CBF)
 ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
 ![C#](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=512BD4)
+![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
 ![HTML](https://img.shields.io/badge/HTML-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS](https://img.shields.io/badge/CSS-0D1117?style=for-the-badge&logo=css&logoColor=663399)
 ![FiveM](https://img.shields.io/badge/FiveM-0D1117?style=for-the-badge&logo=fivem&logoColor=F40552)
 ![Cfx.re](https://img.shields.io/badge/Cfx.re-0D1117?style=for-the-badge&logo=lua&logoColor=F2EBE4)
 
-**Daily:** Godot 4 · GDScript &nbsp;·&nbsp; **School / tools:** Python, C# &nbsp;·&nbsp; **Aiming at:** FiveM / Cfx.re
+**Daily:** Godot 4 · GDScript &nbsp;·&nbsp; **School / tools:** Python, C#, C &nbsp;·&nbsp; **Aiming at:** FiveM / Cfx.re
 
 </div>
 
