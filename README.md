@@ -4,9 +4,9 @@
 
 # akuvent
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=F2EBE4&center=true&vCenter=true&width=760&lines=Godot+games+I+would+actually+play;Freakin+grinding%21;Kewl+training+projects+I+archive;First+real+game+soon%21)](https://github.com/Akuvent)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=F2EBE4&center=true&vCenter=true&width=760&lines=Team+fighter%3A+Freakin%27+Hell;Solo+C+roguelike%3A+TermiLike;Shipped+Solace+on+itch.io;Combat+juice+%26+training+archives)](https://github.com/Akuvent)
 
-**Godot 2D games · Games made with passion · Combat juice · Training archives**
+**Godot 2D · C# combat · C roguelikes · Jam ships · Training archives**
 
 [![YouTube](https://img.shields.io/badge/YouTube-Cliffwake-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Cliffwaketeam)
 [![Instagram](https://img.shields.io/badge/Instagram-cliffwake.team-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cliffwake.team/)
@@ -25,12 +25,12 @@
 
 I make video games. I have been playing them since I was a kid and that is still the career I want.
 
-I ship small Godot projects in public under **@akuvent** and put the public-facing stuff under **@Cliffwake**.
+I ship games and experiments in public under **@akuvent** and put the public-facing brand under **@Cliffwake**.
 
-- Based in France
-- Public work is Godot 4 / GDScript. Python is the first language I learned in high school
-- Next up: FiveM resource work (Cfx.re, NUI)
-- Training until the first real game is something I would play for the speed and the timing, not just because I made it
+- Based in France · aiming at **École 42** after the bac
+- **Godot 4** (GDScript and C#) for games; **C99** for small systems and roguelike prototypes
+- Python was my first language in high school
+- I also learn **FiveM / Cfx.re** (Lua, NUI) on the side — practice and small paid-asset experiments stay **off GitHub** on purpose (not everything belongs in an open repo when the goal is selling resources)
 
 ---
 
@@ -38,10 +38,12 @@ I ship small Godot projects in public under **@akuvent** and put the public-faci
 
 | Area | What I am building |
 |---|---|
-| **Training** | Closing small Godot games so movement, combat, and level flow stick |
-| **First game** | A game built around speed and timing, not a pletora of systems |
-| **Feel** | Combat juice, knockback, parry windows, heat, camera punch, SFX that fires on hit |
-| **Side work** | FiveM / Cfx.re assets, next to games. Not public yet |
+| **Team game** | [**Freakin' Hell**](https://github.com/Akuvent/freakin-hell) — 2D arena fighter with the Cliffwake crew; active prototype, bigger design pass when everyone is off school |
+| **Solo** | [**TermiLike**](https://github.com/Akuvent/termilike) — tiny turn-based ASCII roguelike in C (CDDA nerd energy, small scope) |
+| **Shipped** | [**Solace**](https://akuvent.itch.io/solace) — Comfy Jam Autumn 2026 (playable on itch.io) |
+| **Paused** | [**Kinetum: Please Slow Down**](https://github.com/Akuvent/kinetum-please-slow-down) — team project with a friend; on hold while he is not contributing |
+| **Craft** | Combat feel: knockback, stocks, parry/heat where it fits, camera punch, hit SFX |
+| **FiveM (private)** | Learning and eventual **paid** Cfx.re assets — kept local / storefront-side, not mirrored here as open source |
 
 ---
 
@@ -65,19 +67,19 @@ I ship small Godot projects in public under **@akuvent** and put the public-faci
 
 <div align="center">
 
-[![Solace](https://img.shields.io/badge/Solace-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/ozzz35/ComfyJamGame)
-[![Kinetum: Please Slow Down](https://img.shields.io/badge/Kinetum:_Please_Slow_Down-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/Akuvent/kinetum-please-slow-down)
 [![Freakin' Hell](https://img.shields.io/badge/Freakin'_Hell-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/Akuvent/freakin-hell)
 [![termilike](https://img.shields.io/badge/termilike-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/Akuvent/termilike)
+[![Solace](https://img.shields.io/badge/Solace-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/ozzz35/ComfyJamGame)
+[![Kinetum: Please Slow Down](https://img.shields.io/badge/Kinetum:_Please_Slow_Down-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F2EBE4&labelColor=111827)](https://github.com/Akuvent/kinetum-please-slow-down)
 
 </div>
 
 | Project | Description |
 |---|---|
-| [**Kinetum:_Please_Slow_Down**](https://github.com/Akuvent/kinetum-please-slow-down) | One bullet, parry, heat. Built around speed: read the shot, parry it, and turn the fight before it cools down. |
-| [**Solace**](https://github.com/ozzz35/ComfyJamGame) | A cozy game about blowing leaves away from gardens made for the comfy game jam 2026! |
-| [**Freakin' Hell**](https://github.com/Akuvent/freakin-hell) | 2D arena fighter in Godot 4.7 with C#. Local two-player combat, shifting platforms, virus rot, stocks and match flow. Card builds and online play planned. |
-| [**termilike**](https://github.com/Akuvent/termilike) | ASCII turn-based roguelike in C99. Fixed grid, `@` player, instant WASD input. Ecole 42 piscine-style Makefile on MSYS2 UCRT64. |
+| [**Freakin' Hell**](https://github.com/Akuvent/freakin-hell) | 2D arena fighter in Godot 4.7 with C#. Team project — local two-player combat, shifting platforms, virus rot, stocks and match flow. Cards and online later. |
+| [**termilike**](https://github.com/Akuvent/termilike) | Solo ASCII turn-based roguelike in C99. Fixed grid, `@` player, instant WASD input. École 42–style Makefile on MSYS2 UCRT64. |
+| [**Solace**](https://github.com/ozzz35/ComfyJamGame) | Cozy leaf-blowing jam game — **shipped** for Comfy Jam Autumn 2026. [Play on itch.io](https://akuvent.itch.io/solace). |
+| [**Kinetum:_Please_Slow_Down**](https://github.com/Akuvent/kinetum-please-slow-down) | Team prototype (not solo): one bullet, parry, heat. **Paused** — waiting on a teammate who stepped back. |
 ---
 
 ## Tech Stack
@@ -94,7 +96,7 @@ I ship small Godot projects in public under **@akuvent** and put the public-faci
 ![FiveM](https://img.shields.io/badge/FiveM-0D1117?style=for-the-badge&logo=fivem&logoColor=F40552)
 ![Cfx.re](https://img.shields.io/badge/Cfx.re-0D1117?style=for-the-badge&logo=lua&logoColor=F2EBE4)
 
-**Daily:** Godot 4 · GDScript &nbsp;·&nbsp; **School / tools:** Python, C#, C &nbsp;·&nbsp; **Aiming at:** FiveM / Cfx.re
+**Games:** Godot 4 · GDScript · C# &nbsp;·&nbsp; **Solo systems:** C99 &nbsp;·&nbsp; **School / tools:** Python &nbsp;·&nbsp; **Side (not on this profile):** FiveM / Cfx.re — learning & commercial assets, private repos only
 
 </div>
 
