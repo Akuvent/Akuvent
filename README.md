@@ -32,6 +32,10 @@ I ship games and experiments in public under **@akuvent** and put the public-fac
 - Python was my first language in high school
 - I also learn **FiveM / Cfx.re** (Lua, NUI) on the side — practice and small paid-asset experiments stay **off GitHub** on purpose (not everything belongs in an open repo when the goal is selling resources)
 
+## Commissions
+
+Commissions open: **mods**, **Godot**, **Roblox (Luau)**. **Art & video editing** too via **Cliffwake**. DM on [Discord](https://discord.gg/qyRTekjjUD) (**minavent_**) or [cliffwake.team@gmail.com](mailto:cliffwake.team@gmail.com) with what you want built.
+
 ---
 
 ## Current Focus
